@@ -15,7 +15,18 @@ Browse SVG/PNG/JPEG/WebP images in a visual gallery with search, theme switching
 
 ## Installation
 
+### From Marketplace
+
 Search `SVG Gallery` in the Extensions Marketplace and click **Install**.
+
+### Manual Install
+
+If the extension is not yet searchable in the Marketplace:
+
+1. Open [Svg Gallery](https://open-vsx.org/extension/dwqs/svg-gallery) in your browser
+2. Click the **Download** button on the right side to download the `.vsix` file
+3. Open Cursor, press `Cmd+Shift+P` and run `Extensions: Install from VSIX...`
+4. Select the downloaded `.vsix` file to install
 
 ## Usage
 
