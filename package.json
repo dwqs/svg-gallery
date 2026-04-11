@@ -1,0 +1,58 @@
+{
+  "name": "svg-gallery",
+  "displayName": "SVG Gallery",
+  "description": "Browse SVG/PNG/JPEG/WebP images in a visual gallery with search, theme switching, size adjustment, and SVGO compression",
+  "version": "1.0.1",
+  "publisher": "dwqs",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/dwqs/cursor-svg-gallery"
+  },
+  "license": "MIT",
+  "icon": "images/icon.png",
+  "engines": {
+    "vscode": "^1.85.0"
+  },
+  "keywords": [
+    "svg",
+    "gallery",
+    "preview",
+    "icons"
+  ],
+  "categories": [
+    "Other"
+  ],
+  "main": "./out/extension.js",
+  "contributes": {
+    "commands": [
+      {
+        "command": "svgGallery.open",
+        "title": "SVG Gallery: Open"
+      }
+    ],
+    "menus": {
+      "explorer/context": [
+        {
+          "command": "svgGallery.open",
+          "when": "explorerResourceIsFolder",
+          "group": "navigation"
+        }
+      ]
+    }
+  },
+  "scripts": {
+    "compile": "node esbuild.mjs",
+    "watch": "node esbuild.mjs --watch",
+    "package": "pnpm run compile && vsce package --no-dependencies"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "@types/vscode": "^1.85.0",
+    "@vscode/vsce": "^2.32.0",
+    "esbuild": "^0.28.0",
+    "typescript": "^5.4.0"
+  },
+  "dependencies": {
+    "svgo": "^4.0.1"
+  }
+}
