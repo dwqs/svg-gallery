@@ -19,6 +19,12 @@ Browse SVG/PNG/JPEG/WebP images in a visual gallery with search, theme switching
 
 Search `SVG Gallery` in the Extensions Marketplace and click **Install**.
 
+### From Command Line
+
+```bash
+cursor --install-extension dwqs.svg-gallery
+```
+
 ### Manual Install
 
 If the extension is not yet searchable in the Marketplace:
