@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="{{CSS_URI}}">
+  <title>SVG Gallery</title>
+</head>
+<body>
+  <div class="toolbar">
+    <input type="text" id="search" placeholder="Filter by name..." autocomplete="off">
+    <div class="toolbar-right">
+      <label class="size-control">
+        <span class="size-label" id="sizeLabel">48px</span>
+        <input type="range" id="sizeSlider" min="24" max="160" value="48" step="8">
+      </label>
+      <span class="count" id="count"></span>
+      <button class="toolbar-btn" id="batchCompress" title="Compress all SVGs with SVGO">⚡ Batch SVGO</button>
+      <button class="theme-toggle" id="themeToggle" title="Toggle theme">🌙</button>
+    </div>
+  </div>
+  <div class="grid" id="grid"></div>
+  <div class="empty" id="empty" style="display:none">No matching images found.</div>
+  <div class="toast" id="toast"></div>
+  <script>
+    const imageData = '{{IMAGE_DATA}}';
+  </script>
+  <script src="{{JS_URI}}"></script>
+</body>
+</html>
