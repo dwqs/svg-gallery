@@ -1,0 +1,316 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --bg: #1e1e1e;
+  --fg: #cccccc;
+  --fg-muted: #888888;
+  --input-bg: #2d2d2d;
+  --input-border: #444444;
+  --input-fg: #cccccc;
+  --focus-border: #007acc;
+  --card-bg: #252526;
+  --card-border: #333333;
+  --card-hover-bg: #2a2d2e;
+  --overlay-bg: rgba(30, 30, 30, 0.95);
+  --btn-bg: #333333;
+  --btn-fg: #cccccc;
+  --btn-hover-bg: #3e3e3e;
+  --btn-primary-bg: #007acc;
+  --btn-primary-fg: #ffffff;
+  --btn-primary-hover-bg: #0098ff;
+  --btn-danger-bg: #c53434;
+  --btn-danger-fg: #ffffff;
+  --btn-danger-hover-bg: #e04040;
+  --badge-bg: #333333;
+  --badge-fg: #aaaaaa;
+  --scrollbar-thumb: #424242;
+  --toast-bg: #333333;
+  --toast-fg: #cccccc;
+}
+
+[data-theme="light"] {
+  --bg: #ffffff;
+  --fg: #333333;
+  --fg-muted: #777777;
+  --input-bg: #ffffff;
+  --input-border: #cccccc;
+  --input-fg: #333333;
+  --focus-border: #007acc;
+  --card-bg: #f5f5f5;
+  --card-border: #e0e0e0;
+  --card-hover-bg: #eaeaea;
+  --overlay-bg: rgba(245, 245, 245, 0.95);
+  --btn-bg: #e0e0e0;
+  --btn-fg: #333333;
+  --btn-hover-bg: #d0d0d0;
+  --btn-primary-bg: #007acc;
+  --btn-primary-fg: #ffffff;
+  --btn-primary-hover-bg: #0098ff;
+  --btn-danger-bg: #c53434;
+  --btn-danger-fg: #ffffff;
+  --btn-danger-hover-bg: #e04040;
+  --badge-bg: #e0e0e0;
+  --badge-fg: #555555;
+  --scrollbar-thumb: #c0c0c0;
+  --toast-bg: #e0e0e0;
+  --toast-fg: #333333;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  font-size: 13px;
+  background: var(--bg);
+  color: var(--fg);
+  padding: 16px;
+}
+
+::-webkit-scrollbar { width: 8px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: var(--scrollbar-thumb); border-radius: 4px; }
+
+.toolbar {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 16px;
+  flex-wrap: wrap;
+}
+
+.toolbar input[type="text"] {
+  padding: 6px 12px;
+  border: 1px solid var(--input-border);
+  border-radius: 4px;
+  background: var(--input-bg);
+  color: var(--input-fg);
+  font-size: 13px;
+  width: 240px;
+  outline: none;
+  transition: border-color 0.15s;
+}
+
+.toolbar input[type="text"]:focus {
+  border-color: var(--focus-border);
+}
+
+.toolbar-right {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-left: auto;
+}
+
+.size-control {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.size-label {
+  font-size: 12px;
+  color: var(--fg-muted);
+  min-width: 36px;
+  text-align: right;
+}
+
+.size-control input[type="range"] {
+  width: 100px;
+  accent-color: var(--focus-border);
+}
+
+.count {
+  font-size: 12px;
+  color: var(--fg-muted);
+  white-space: nowrap;
+}
+
+.toolbar-btn {
+  padding: 4px 12px;
+  border: 1px solid var(--input-border);
+  border-radius: 4px;
+  background: var(--btn-bg);
+  color: var(--fg);
+  font-size: 12px;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: background 0.15s, border-color 0.15s;
+}
+
+.toolbar-btn:hover {
+  background: var(--btn-hover-bg);
+  border-color: var(--focus-border);
+}
+
+.toolbar-btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.theme-toggle {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 30px;
+  height: 30px;
+  border: 1px solid var(--input-border);
+  border-radius: 4px;
+  background: var(--btn-bg);
+  color: var(--fg);
+  cursor: pointer;
+  font-size: 16px;
+  transition: background 0.15s, border-color 0.15s;
+  flex-shrink: 0;
+}
+
+.theme-toggle:hover {
+  background: var(--btn-hover-bg);
+  border-color: var(--focus-border);
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(120px, 1fr));
+  gap: 12px;
+}
+
+.card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  padding: 12px 8px;
+  border: 1px solid var(--card-border);
+  border-radius: 6px;
+  background: var(--card-bg);
+  cursor: default;
+  transition: background 0.15s, border-color 0.15s;
+}
+
+.card:hover {
+  background: var(--card-hover-bg);
+  border-color: var(--focus-border);
+}
+
+.card .preview {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  min-height: 48px;
+}
+
+.card .preview img {
+  transition: width 0.15s, height 0.15s;
+}
+
+.card .name {
+  font-size: 11px;
+  color: var(--fg-muted);
+  word-break: break-all;
+  text-align: center;
+  line-height: 1.4;
+  max-width: 100%;
+}
+
+.card:hover .name {
+  color: var(--fg);
+}
+
+.card .badge {
+  position: absolute;
+  top: 4px;
+  right: 4px;
+  font-size: 9px;
+  padding: 1px 5px;
+  border-radius: 3px;
+  background: var(--badge-bg);
+  color: var(--badge-fg);
+  text-transform: uppercase;
+  font-weight: 600;
+  letter-spacing: 0.3px;
+}
+
+.card .actions {
+  position: absolute;
+  inset: 0;
+  display: none;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  background: var(--overlay-bg);
+  border-radius: 6px;
+}
+
+.card:hover .actions {
+  display: flex;
+}
+
+.card .actions button {
+  padding: 4px 10px;
+  border: 1px solid var(--input-border);
+  border-radius: 4px;
+  background: var(--btn-bg);
+  color: var(--btn-fg);
+  font-size: 11px;
+  cursor: pointer;
+  min-width: 90px;
+  transition: background 0.1s;
+}
+
+.card .actions button:hover {
+  background: var(--btn-hover-bg);
+}
+
+.card .actions button.primary {
+  background: var(--btn-primary-bg);
+  color: var(--btn-primary-fg);
+  border-color: var(--btn-primary-bg);
+}
+
+.card .actions button.primary:hover {
+  background: var(--btn-primary-hover-bg);
+}
+
+.card .actions button.danger {
+  background: var(--btn-danger-bg);
+  color: var(--btn-danger-fg);
+  border-color: var(--btn-danger-bg);
+}
+
+.card .actions button.danger:hover {
+  background: var(--btn-danger-hover-bg);
+}
+
+.empty {
+  text-align: center;
+  padding: 48px 16px;
+  color: var(--fg-muted);
+  font-size: 14px;
+}
+
+.toast {
+  position: fixed;
+  bottom: 20px;
+  left: 50%;
+  transform: translateX(-50%) translateY(100px);
+  padding: 8px 20px;
+  border-radius: 6px;
+  background: var(--toast-bg);
+  color: var(--toast-fg);
+  font-size: 13px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+  opacity: 0;
+  transition: transform 0.3s ease, opacity 0.3s ease;
+  z-index: 100;
+  pointer-events: none;
+}
+
+.toast.show {
+  transform: translateX(-50%) translateY(0);
+  opacity: 1;
+}
