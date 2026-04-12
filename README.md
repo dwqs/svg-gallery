@@ -15,24 +15,29 @@ Browse SVG/PNG/JPEG/WebP images in a visual gallery with search, theme switching
 
 ## Installation
 
-### From Marketplace
+### Cursor
 
-Search `SVG Gallery` in the Extensions Marketplace and click **Install**.
-
-### From Command Line
+Search `SVG Gallery` in the Extensions Marketplace and click **Install**, or install from the command line:
 
 ```bash
 cursor --install-extension dwqs.svg-gallery
 ```
 
-### Manual Install
+You can also install it from [Open VSX](https://open-vsx.org/extension/dwqs/svg-gallery):
 
-If the extension is not yet searchable in the Marketplace:
+1. Click the **Download** button on the right side to download the .vsix file
+2. Open Cursor, press `Cmd+Shift+P` and run `Extensions: Install from VSIX...`
+3. Select the downloaded .vsix file to install
 
-1. Open [Svg Gallery](https://open-vsx.org/extension/dwqs/svg-gallery) in your browser
-2. Click the **Download** button on the right side to download the `.vsix` file
-3. Open Cursor, press `Cmd+Shift+P` and run `Extensions: Install from VSIX...`
-4. Select the downloaded `.vsix` file to install
+### VS Code
+
+Search `SVG Gallery Viewer` in the Extensions Marketplace and click **Install**, or install from the command line:
+
+```bash
+code --install-extension dwqs.svg-gallery-viewer
+```
+
+You can also install it from [VS Marketplace](https://marketplace.visualstudio.com/items?itemName=dwqs.svg-gallery-viewer).
 
 ## Usage
 
