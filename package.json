@@ -2,11 +2,11 @@
   "name": "svg-gallery",
   "displayName": "SVG Gallery",
   "description": "Browse SVG/PNG/JPEG/WebP images in a visual gallery with search, theme switching, size adjustment, and SVGO compression",
-  "version": "1.0.5",
+  "version": "1.1.0",
   "publisher": "dwqs",
   "repository": {
     "type": "git",
-    "url": "https://github.com/dwqs/cursor-svg-gallery"
+    "url": "https://github.com/dwqs/svg-gallery"
   },
   "license": "MIT",
   "icon": "images/icon.png",
@@ -17,7 +17,17 @@
     "svg",
     "gallery",
     "preview",
-    "icons"
+    "icons",
+    "images",
+    "png",
+    "jpeg",
+    "webp",
+    "search",
+    "theme",
+    "compress",
+    "batch",
+    "svgo",
+    "viewer"
   ],
   "categories": [
     "Other"
