@@ -4,3 +4,4 @@ out
 *.vsix
 .pnpm-store
 .cursor
+package.md
