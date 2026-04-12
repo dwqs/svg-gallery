@@ -2,7 +2,7 @@
   "name": "svg-gallery",
   "displayName": "SVG Gallery",
   "description": "Browse SVG/PNG/JPEG/WebP images in a visual gallery with search, theme switching, size adjustment, and SVGO compression",
-  "version": "1.0.3",
+  "version": "1.0.5",
   "publisher": "dwqs",
   "repository": {
     "type": "git",
