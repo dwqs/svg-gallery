@@ -50,5 +50,4 @@ You can also install it from [VS Marketplace](https://marketplace.visualstudio.c
 Right-click any folder in the Explorer sidebar → `SVG Gallery: Open`.
 
 ## License
-
 MIT
